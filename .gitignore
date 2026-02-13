@@ -1,0 +1,31 @@
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# General logs/temp
+*.log
+*.tmp
+
+# Node/CDK
+**/node_modules/
+**/dist/
+cdk.out/
+
+# Java/Maven/Graal
+**/target/
+**/.mvn/
+
+# .NET
+**/bin/
+**/obj/
+
+# Test/coverage artifacts
+**/coverage/
+**/TestResults/
+**/jacoco.exec
+**/site/
+
+# Lambda packaging output
+**/publish/
